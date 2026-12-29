@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": "CyberNova2333/embedded-anti-claude-script",
+  "visibility": "public",
+  "category": "infra",
+  "description": "嵌入式防 Anthropic/Claude 工具集：提供 CLAUDE.md 禁止声明同步工具与浏览器端 Nginx 403 拦截脚本。",
+  "topics": [
+    "anti-claude",
+    "anthropic",
+    "claudebot",
+    "cloudflare-workers",
+    "security",
+    "mitnc"
+  ],
+  "homepage": "https://docs.cbnv.me/embedded-anti-claude-script/",
+  "license": "Other",
+  "readme": {
+    "primary": "zh-CN",
+    "languages": [
+      "zh-CN",
+      "en"
+    ]
+  },
+  "docsSite": {
+    "path": "docs-site",
+    "url": "https://docs.cbnv.me/embedded-anti-claude-script/"
+  },
+  "workflows": {
+    "ci": ".github/workflows/checks.yml",
+    "docsPages": ".github/workflows/docs-pages.yml"
+  }
+}
