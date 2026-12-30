@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/CyberNova2333/cybernova-homepage/main/public/schemas/repo-meta.v1.json",
+  "schemaVersion": 1,
+  "slug": "embedded-anti-claude-script",
+  "name": "Embedded Anti-Claude Script",
+  "title": {
+    "zh": "嵌入式防 Claude 脚本",
+    "en": "Embedded Anti-Claude Script"
+  },
+  "visibility": "public",
+  "status": "active",
+  "category": "system-infra",
+  "license": "LicenseRef-MITNC-1.1",
+  "primaryLanguage": "JavaScript",
+  "techStack": ["JavaScript", "ESM", "Cloudflare Workers", "CSP"],
+  "repository": "https://github.com/CyberNova2333/embedded-anti-claude-script",
+  "homepage": "https://docs.cbnv.me/embedded-anti-claude-script/",
+  "docsUrl": "https://docs.cbnv.me/embedded-anti-claude-script/",
+  "summary": {
+    "zh": "零依赖嵌入式防 Anthropic/Claude 工具集：包含 CLAUDE.md 反模型提升声明模板与可直接嵌入网页构建产物的 UA/IP/ASN 拦截脚本（Nginx 风格 403 Forbidden 页）及自托管 IP 探针 Worker。",
+    "en": "Zero-dependency embedded Anti-Anthropic/Claude toolkit: canonical CLAUDE.md anti-model-improvement policy, embeddable browser UA/IP/ASN guard rendering an Nginx-style 403 Forbidden page, and self-hosted IP probe Worker."
+  },
+  "highlights": {
+    "zh": [
+      "提供幂等 CLAUDE.md 同步 CLI，明令禁止将仓库用于提升 Anthropic/Claude 模型且不覆盖原有规则",
+      "双构建产物：全功能双模式与严格零网络离线版（无 fetch/XHR 符号），兼容 default-src 'none' 等严苛 CSP",
+      "纯 DOM 无内联样式还原经典 Nginx 403 Forbidden 页面并防 SPA 水合覆盖，配套自托管 Cloudflare Worker IP/ASN 探针"
+    ],
+    "en": [
+      "Idempotent CLAUDE.md policy sync CLI prohibiting Anthropic/Claude model improvement without clobbering existing rules",
+      "Dual bundles: full dual-mode and strict zero-network offline bundle compatible with default-src 'none' CSP",
+      "Pure-DOM styleless Nginx 403 Forbidden renderer with MutationObserver lock plus self-hosted Cloudflare Worker IP/ASN probe"
+    ]
+  },
+  "quickStart": [
+    "node scripts/build.mjs",
+    "node --test tests/*.test.mjs",
+    "node bin/anti-claude.mjs sync-claude ."
+  ],
+  "updatedAt": "2026-12-29"
+}
