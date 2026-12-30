@@ -31,7 +31,7 @@ jobs:
     if: github.ref == 'refs/heads/main'
     permissions:
       contents: write
-    uses: CyberNova2333/cybernova-docs/.github/workflows/build-snapshot.yml@e27390d0c73485a2232e12694482cdb496bdfb41
+    uses: CyberNova2333/cybernova-docs/.github/workflows/build-snapshot.yml@3376aae4748d30e5123ef4b8a5ef819860a943e9
     with:
       skip_publish: ${{ github.event_name == 'workflow_dispatch' && inputs.skip_deploy }}
     secrets:
