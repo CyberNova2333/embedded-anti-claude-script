@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "2026-12-29",
+  "artifacts": {
+    "anti-claude.js": {
+      "bytes": 34774,
+      "sha256": "ae30b985d83e38e91f83f28c13a010cceb24db826bc35c74241f81100b57b0a4",
+      "sri": "sha256-rjC5hdg+OOkfg/KME6AQzOsk24Jrw1x0JB+BEAtXsKQ=",
+      "cspHash": "'sha256-rjC5hdg+OOkfg/KME6AQzOsk24Jrw1x0JB+BEAtXsKQ='"
+    },
+    "anti-claude.min.js": {
+      "bytes": 28336,
+      "sha256": "8e8c5a9ee11739a3d6de74320d78b118287db47b3eb6bcdf237321dc9e70d52e",
+      "sri": "sha256-joxanuEXOaPW3nQyDXixGCh9tHs+trzfI3Mh3J5w1S4=",
+      "cspHash": "'sha256-joxanuEXOaPW3nQyDXixGCh9tHs+trzfI3Mh3J5w1S4='"
+    },
+    "anti-claude.offline.js": {
+      "bytes": 29058,
+      "sha256": "040d602f07f8e5d4232e92ef0b6f683900c51a755db52c3999fd9f644422488a",
+      "sri": "sha256-BA1gLwf45dQjLpLvC29oOQDFGnVdtSw5mf2fZEQiSIo=",
+      "cspHash": "'sha256-BA1gLwf45dQjLpLvC29oOQDFGnVdtSw5mf2fZEQiSIo='"
+    },
+    "anti-claude.offline.min.js": {
+      "bytes": 23729,
+      "sha256": "0da828afb2b32749d1c65b67661966cc3829582a5910c633dcb10f6efe3d9d97",
+      "sri": "sha256-Dagor7KzJ0nRxltnZhlmzDgpWCpZEMYz3LEPbv49nZc=",
+      "cspHash": "'sha256-Dagor7KzJ0nRxltnZhlmzDgpWCpZEMYz3LEPbv49nZc='"
+    }
+  }
+}
