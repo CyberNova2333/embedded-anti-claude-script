@@ -1,0 +1,59 @@
+{
+  "name": "@cybernova2333/embedded-anti-claude-script",
+  "version": "1.0.0",
+  "description": "Embedded Anti-Claude policy (CLAUDE.md) and zero-dependency JavaScript guard with Nginx-style 403 Forbidden page",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CyberNova2333/embedded-anti-claude-script.git"
+  },
+  "homepage": "https://docs.cbnv.me/embedded-anti-claude-script/",
+  "keywords": [
+    "anti-claude",
+    "anthropic",
+    "claudebot",
+    "claude-md",
+    "robots",
+    "security",
+    "403",
+    "nginx"
+  ],
+  "bin": {
+    "anti-claude": "./bin/anti-claude.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./policy": "./src/policy.mjs",
+    "./ip": "./src/ip.mjs",
+    "./core": "./src/core.mjs",
+    "./inject": "./src/inject.mjs",
+    "./worker": "./worker/index.mjs",
+    "./dist/anti-claude.js": "./dist/anti-claude.js",
+    "./dist/anti-claude.min.js": "./dist/anti-claude.min.js",
+    "./dist/anti-claude.offline.js": "./dist/anti-claude.offline.js",
+    "./dist/anti-claude.offline.min.js": "./dist/anti-claude.offline.min.js",
+    "./dist/anti-claude.integrity.json": "./dist/anti-claude.integrity.json"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "src/",
+    "templates/",
+    "worker/index.mjs",
+    "worker/wrangler.example.jsonc",
+    "CLAUDE.md",
+    "LICENSE",
+    "README.md",
+    "README.en.md",
+    "ASSETS_LICENSES.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/build.mjs --check && node --test tests/*.test.mjs"
+  }
+}
